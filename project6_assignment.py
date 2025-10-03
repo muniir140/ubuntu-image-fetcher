@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 from datetime import datetime
 
 def fetch_image():
-    url = input("Enter the image URL: ").strip()
+    url = input("https://images.unsplash.com/photo-1758797849614-aea4f74fb056?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8: ").strip()
 
     folder = "Fetched_Images"
     os.makedirs(folder, exist_ok=True)
@@ -41,3 +41,4 @@ def fetch_image():
 
 if __name__ == "__main__":
     fetch_image()
+
